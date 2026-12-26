@@ -138,8 +138,17 @@
     background:#f3efe6;border-radius:12px;padding:14px;
   }
   .disc b{color:var(--ink)}
-  .credit{margin-top:16px;font-family:'Poppins',sans-serif;font-size:.85rem;font-weight:600;color:var(--muted)}
-  .credit a{color:var(--green);font-weight:800;text-decoration:underline}
+  .credit{margin-top:18px}
+  .credit a{
+    display:inline-flex;align-items:center;gap:9px;padding:11px 22px;border-radius:999px;
+    font-family:'Poppins',sans-serif;font-size:.88rem;font-weight:700;color:#fff;text-decoration:none;
+    background:linear-gradient(100deg,var(--green-dark),var(--green),var(--red),var(--green-dark));
+    background-size:300% 100%;animation:srs 6s linear infinite;
+    box-shadow:0 6px 16px rgba(15,107,58,.25);
+  }
+  .credit svg{width:18px;height:18px;fill:#fff;flex-shrink:0}
+  @keyframes srs{to{background-position:-300% 0}}
+  @media (prefers-reduced-motion:reduce){.join-link,.dot,.credit a{animation:none}}
 
   /* ---------- STICKY BAR ---------- */
   .sticky{
@@ -182,9 +191,9 @@
     <p class="lead">பங்குச் சந்தையை எளிய தமிழில் கற்றுக்கொள்ளுங்கள்</p>
     <p class="sub">Nifty, Bank Nifty, சார்ட் பகுப்பாய்வு — அனைத்தும் ஒரே இடத்தில்.</p>
 
-    <a href=" https://t.me/+aMLefxVrM15jZDIx">
+    <a class="join-link" href="https://t.me/+aMLefxVrM15jZDIx">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.04 15.6l-.38 5.3c.54 0 .78-.23 1.06-.51l2.55-2.44 5.28 3.87c.97.53 1.65.25 1.91-.9l3.46-16.2c.31-1.43-.52-1.99-1.46-1.64L1.15 10.87c-1.39.54-1.37 1.32-.24 1.67l5.2 1.62L18.2 6.6c.57-.38 1.09-.17.66.21z"/></svg>
-      JOIN FREE TELGRAM CHANNEL
+      JOIN FREE TELEGRAM CHANNEL
     </a>
     <p class="free">இலவசமாக இணையலாம் • எப்போது வேண்டுமானாலும் விலகலாம்</p>
   </div>
@@ -226,9 +235,9 @@
   <div class="cta-box">
     <h2>இன்றே கற்றலைத் தொடங்குங்கள்</h2>
     <p>சேர்வது முற்றிலும் இலவசம்.</p>
-    <a href=" https://t.me/+aMLefxVrM15jZDIx">
+    <a class="join-link" href="https://t.me/+aMLefxVrM15jZDIx">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.04 15.6l-.38 5.3c.54 0 .78-.23 1.06-.51l2.55-2.44 5.28 3.87c.97.53 1.65.25 1.91-.9l3.46-16.2c.31-1.43-.52-1.99-1.46-1.64L1.15 10.87c-1.39.54-1.37 1.32-.24 1.67l5.2 1.62L18.2 6.6c.57-.38 1.09-.17.66.21z"/></svg>
-      JOIN FREE TELGRAM CHANNEL
+      JOIN FREE TELEGRAM CHANNEL
     </a>
   </div>
 </main>
@@ -236,13 +245,13 @@
 <footer>
   <p class="disc"><b>பொறுப்புத் துறப்பு:</b> இந்த சேனல் கல்வி நோக்கத்திற்காக மட்டுமே. இது முதலீட்டு ஆலோசனை அல்ல. பங்குச் சந்தை முதலீடுகள் சந்தை அபாயங்களுக்கு உட்பட்டவை. முதலீடு செய்வதற்கு முன் உங்கள் சொந்த ஆய்வு செய்யுங்கள் அல்லது SEBI பதிவு பெற்ற ஆலோசகரை அணுகவும்.<br><br>
   <b>Disclaimer:</b> This channel is for educational purposes only and is not investment advice. Stock market investments are subject to market risks.</p>
-  <p class="credit">Ads managed by <a href="https://t.me/srsagency" target="_blank" rel="noopener">SRS Tech Agency</a></p>
+  <p class="credit"><a href="https://t.me/srsagency" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.04 15.6l-.38 5.3c.54 0 .78-.23 1.06-.51l2.55-2.44 5.28 3.87c.97.53 1.65.25 1.91-.9l3.46-16.2c.31-1.43-.52-1.99-1.46-1.64L1.15 10.87c-1.39.54-1.37 1.32-.24 1.67l5.2 1.62L18.2 6.6c.57-.38 1.09-.17.66.21z"/></svg>Ads by SRS Agency</a></p>
 </footer>
 
 <div class="sticky">
-  <a href=" https://t.me/+aMLefxVrM15jZDIx">
+  <a class="join-link" href="https://t.me/+aMLefxVrM15jZDIx">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.04 15.6l-.38 5.3c.54 0 .78-.23 1.06-.51l2.55-2.44 5.28 3.87c.97.53 1.65.25 1.91-.9l3.46-16.2c.31-1.43-.52-1.99-1.46-1.64L1.15 10.87c-1.39.54-1.37 1.32-.24 1.67l5.2 1.62L18.2 6.6c.57-.38 1.09-.17.66.21z"/></svg>
-    JOIN FREE TELGRAM CHANNEL
+    JOIN FREE TELEGRAM CHANNEL
   </a>
 </div>
 
@@ -255,7 +264,7 @@
     ============================== */
 
     const CONFIG = Object.freeze({
-        pixelId: ' 2343707476566557',
+        pixelId: '2343707476566557',
         telegramUrl: 'https://t.me/+aMLefxVrM15jZDIx',
 
         // Visitor qualification
@@ -679,7 +688,26 @@
     }
 
 
-  
+    /* Back from Telegram: page may be restored from cache, so re-enable buttons */
+
+    window.addEventListener('pageshow', (event) => {
+
+        if (event.persisted) {
+            navigationStarted = false;
+        }
+
+    });
+
+
+    /* Visitor returned to the tab: check PageView again */
+
+    window.addEventListener('focus', tryQualifiedPageView);
+
+    document.addEventListener(
+        'visibilitychange',
+        tryQualifiedPageView
+    );
+
 
     loadMetaPixel();
 
